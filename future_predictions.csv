@@ -1,0 +1,5 @@
+hours_studied,sleep_hours,attendance_percent,previous_scores,predicted_exam_score
+5.0,7.0,80.0,70,30.862000000000002
+9.0,6.0,90.0,85,40.649999999999984
+2.0,5.0,60.0,50,23.74600000000001
+7.0,8.0,95.0,88,41.749000000000024
